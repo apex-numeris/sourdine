@@ -21,6 +21,14 @@ les chiffres publiés ne bougent pas. Chaque version publiée regèle les deux �
 - `make site-check`, `make site-deploy` et `make site-verify`, et la marche à suivre dans
   `docs/07` (§ 7) et `docs/08` (§ 11).
 
+### Modifié
+
+- Cible docker : image épinglée `prom/alertmanager:v0.35.1` à la place de `v0.35.0`
+  (pull request Dependabot #7 du 30 novembre 2026). Correctif de bug en amont : le délai
+  d'inactivité du serveur HTTP passe de 90 secondes à 6 minutes. La campagne docker de la
+  pull request reste dans la tolérance de l'échantillon gelé de la version 1.1.0, produit
+  sur Alertmanager 0.35.0.
+
 ## 1.1.0 (13 novembre 2026)
 
 Version mineure : un scénario entre, la ligne de base est corrigée, l'interface du détecteur

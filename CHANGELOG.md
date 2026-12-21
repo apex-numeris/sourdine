@@ -28,6 +28,15 @@ les chiffres publiés ne bougent pas. Chaque version publiée regèle les deux �
   d'inactivité du serveur HTTP passe de 90 secondes à 6 minutes. La campagne docker de la
   pull request reste dans la tolérance de l'échantillon gelé de la version 1.1.0, produit
   sur Alertmanager 0.35.0.
+- Cible docker : image épinglée `prom/prometheus:v3.13.7` à la place de `v3.13.5`, sur la
+  même ligne LTS (pull request Dependabot #8 du 14 décembre 2026). Elle apporte les six
+  correctifs de sécurité de la version 3.13.6 (Go 1.26.11 pour `net/http`,
+  `golang.org/x/net`, OpenTelemetry, `klauspost/compress`, gRPC, redirection ouverte de
+  l'interface) et ses sept correctifs de bugs (PromQL, TSDB, écriture distante, réponses
+  HTTP compressées). L'image de la 3.13.6 n'est parue ni sur Docker Hub ni sur Quay, et la
+  3.13.7 corrige la fabrication des images. La campagne docker de la pull request reste
+  dans la tolérance de l'échantillon gelé de la version 1.1.0, produit sur Prometheus
+  3.13.5.
 
 ## 1.1.0 (13 novembre 2026)
 
